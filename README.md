@@ -1,0 +1,100 @@
+# velocipede-utils 
+
+[English](README.md) | [Русский](README.ru.md)
+
+This project is a centralized library that provides a wide range of functions: reusable data models, services, and extensions that are designed to simplify and speed up the development of business applications, particularly in the areas of ERP and CRM.
+
+## Idea
+
+This library was created to solve the problem of code duplication and disparate object models when developing business applications. For example, I often had to create identical entities and services in different projects, which led to a loss of time and complicated support. It is worth noting that each project had its own repository, which complicated the integration between projects and the ability to change the object model.
+
+As a result, it was decided to create a mono-repository, which included most of the previously created projects, as well as a common object model for representing data in the DB. This approach allows:
+- Avoid code duplication.
+- Ensure data consistency between projects.
+- Reduce development time by reusing ready-made components.
+- Simplify refactoring and dependency management.
+
+## Shared
+
+List of the shared projects (reusable data models, services, and extensions):
+
+- [CodeExtensions](VelocipedeUtils/Shared/src/CodeExtensions/README.md)
+- [Communication](VelocipedeUtils/Shared/src/Communication/README.md)
+- [DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.md): unified operations with relational databases, simplifying the extraction and insertion of data from disparate sources.
+- [Models](VelocipedeUtils/Shared/src/Models/README.md)
+- [Models.Business](VelocipedeUtils/Shared/src/Models.Business/README.md): is an implementation of a shared object model for business entities used within the mono-repository.
+- [Office](VelocipedeUtils/Shared/src/Office/README.md): library for working with office document formats.
+- [Office.Extensions](VelocipedeUtils/Shared/src/Office.Extensions/README.md): extension library for working with office document formats.
+- [ServiceDiscoveryBpm](VelocipedeUtils/Shared/src/ServiceDiscoveryBpm/README.md)
+- [WpfExtensions](VelocipedeUtils/Shared/src/WpfExtensions/README.md): is a library of visual elements for WPF applications.
+
+### [VelocipedeUtils.Shared.DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.md)
+
+The library offers functionality for unified operations with relational databases, simplifying the extraction and insertion of data from disparate sources. This functionality may be necessary in applications such as [sqlviewer](https://github.com/alexeysp11/sqlviewer).
+
+An example of executing the `CREATE TABLE IF NOT EXISTS` command and a given SQL query using the common `IVelocipedeDbConnection` interface is shown below:
+```C#
+using IVelocipedeDbConnection dbConnection
+    = VelocipedeDbConnectionFactory.InitializeDbConnection(databaseType);
+
+dbConnection
+    .SetConnectionString(connectionString)
+    .OpenDb()
+    .CreateDbIfNotExists(newDatabaseName)
+    .SwitchDb(newDatabaseName)
+    .ExecuteSqlCommand(sqlQuery, out DataTable dtResult)
+    .CloseDb();
+```
+
+Metadata about the database to which an active connection is established, as well as about the tables in it, can be obtained as follows:
+```C#
+using IVelocipedeDbConnection dbConnection
+    = VelocipedeDbConnectionFactory.InitializeDbConnection(databaseType, connectionString);
+
+dbConnection
+    .OpenDb()
+    .GetAllData(tableName, out DataTable dtData)       // You can get result as DataTable,
+    .GetAllData(tableName, out List<Table1> listData)  // or as List<T>.
+    .GetColumnsOfTable(tableName, out List<VelocipedeColumnInfo> columnInfo)
+    .GetForeignKeys(tableName, out List<VelocipedeForeignKeyInfo> foreignKeyInfo)
+    .GetTriggers(tableName, out List<VelocipedeTriggerInfo> triggerInfo)
+    .GetSqlDefinition(tableName, out string sqlDefinition)
+    .CloseDb();
+```
+
+This library provides functionality for communicating with relational databases using ADO.NET and Dapper under the hood. Information on currently supported database types:
+- [x] [SQLite](https://sqlite.org/)
+- [x] [PostgreSQL](https://www.postgresql.org/)
+- [x] [SQL Server](https://www.microsoft.com/en-us/sql-server)
+- [ ] [MySQL](https://www.mysql.com/)
+- [ ] [Oracle](https://www.oracle.com/database/)
+- [ ] [Clickhouse](https://clickhouse.com/)
+- [ ] [Firebird](https://github.com/FirebirdSQL/firebird)
+
+## Projects
+
+### [Ubp (aka UnifiedBusinessPlatform)](VelocipedeUtils/Ubp/README.md)
+
+This project is a web application on ASP.NET MVC, designed for company management (organizational structure, employee information, and automation of key HR processes).
+
+![Ubp.HomePage](VelocipedeUtils/Ubp/docs/img/Ubp.HomePage.png)
+
+Visualization of the hierarchical structure of the company: organizations, departments, teams, positions:
+
+![Ubp.Organizations](VelocipedeUtils/Ubp/docs/img/Ubp.Organizations.png)
+
+Employee information management:
+
+![Ubp.Employees](VelocipedeUtils/Ubp/docs/img/Ubp.Employees.png)
+
+Planned improvements:
+- **Absence management**: A system for recording vacations, sick leaves, and other types of employee absences.
+- **Payroll calculation**: Automatic calculation of wages based on hours worked and other factors.
+- **Internal Documentation**: A tool for storing and managing internal company documents such as policies, procedures, instructions.
+- **Knowledge Base**: Creating and maintaining a knowledge base for sharing experiences and information between employees.
+
+### [DataStorage](VelocipedeUtils/DataStorage/README.md)
+
+This project is designed to study and implement various types of data storage, as well as to study the principles of building distributed systems.
+
+Project goal: in-depth understanding of the architecture, features and optimization methods of various data storages, from relational databases to key-value and key-attribute-value storages, both in-memory and persistent implementations.
