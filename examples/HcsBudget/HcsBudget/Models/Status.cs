@@ -1,6 +1,6 @@
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Models
+namespace CommonUtils.Examples.HcsBudget.Models
 {
     public class Status
     {

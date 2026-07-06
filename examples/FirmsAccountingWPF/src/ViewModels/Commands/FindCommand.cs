@@ -1,37 +1,36 @@
-using VelocipedeUtils.Examples.FirmsAccounting.ViewModels;
+using CommonUtils.Examples.FirmsAccounting.ViewModels;
 
-namespace VelocipedeUtils.Examples.FirmsAccounting.Commands
+namespace CommonUtils.Examples.FirmsAccounting.Commands;
+
+public class FindCommand : System.Windows.Input.ICommand
 {
-    public class FindCommand : System.Windows.Input.ICommand
+    private MainVM MainVM;
+
+    public FindCommand(MainVM mainVm)
     {
-        private MainVM MainVM;
+        this.MainVM = mainVm;
+    }
 
-        public FindCommand(MainVM mainVm)
+    public event System.EventHandler CanExecuteChanged;
+
+    public bool CanExecute(object parameter)
+    {
+        return true;
+    }
+
+    public void Execute(object parameter)
+    {
+        if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.FirmWindowTitle)
         {
-            this.MainVM = mainVm;
+            this.MainVM.FindFirm();
         }
-
-        public event System.EventHandler CanExecuteChanged;
-
-        public bool CanExecute(object parameter)
+        else if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.DocWindowTitle)
         {
-            return true;
+            this.MainVM.FindDoc();
         }
-
-        public void Execute(object parameter)
+        else
         {
-            if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.FirmWindowTitle)
-            {
-                this.MainVM.FindFirm();
-            }
-            else if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.DocWindowTitle)
-            {
-                this.MainVM.FindDoc();
-            }
-            else
-            {
-                System.Windows.MessageBox.Show("Wrong title, unable to execute FindCommand.", "Exception");
-            }
+            System.Windows.MessageBox.Show("Wrong title, unable to execute FindCommand.", "Exception");
         }
     }
 }

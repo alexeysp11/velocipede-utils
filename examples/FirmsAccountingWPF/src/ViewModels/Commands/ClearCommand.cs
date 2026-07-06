@@ -1,37 +1,36 @@
-using VelocipedeUtils.Examples.FirmsAccounting.ViewModels;
+using CommonUtils.Examples.FirmsAccounting.ViewModels;
 
-namespace VelocipedeUtils.Examples.FirmsAccounting.Commands
+namespace CommonUtils.Examples.FirmsAccounting.Commands;
+
+public class ClearCommand : System.Windows.Input.ICommand
 {
-    public class ClearCommand : System.Windows.Input.ICommand
+    private MainVM MainVM;
+
+    public ClearCommand(MainVM mainVm)
     {
-        private MainVM MainVM;
+        this.MainVM = mainVm;
+    }
 
-        public ClearCommand(MainVM mainVm)
+    public event System.EventHandler CanExecuteChanged;
+
+    public bool CanExecute(object parameter)
+    {
+        return true;
+    }
+
+    public void Execute(object parameter)
+    {
+        if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.FirmWindowTitle)
         {
-            this.MainVM = mainVm;
+            this.MainVM.ClearFirm();
         }
-
-        public event System.EventHandler CanExecuteChanged;
-
-        public bool CanExecute(object parameter)
+        else if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.DocWindowTitle)
         {
-            return true;
+            this.MainVM.ClearDoc();
         }
-
-        public void Execute(object parameter)
+        else
         {
-            if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.FirmWindowTitle)
-            {
-                this.MainVM.ClearFirm();
-            }
-            else if (this.MainVM.MainWindow.Title == this.MainVM.MainWindow.DocWindowTitle)
-            {
-                this.MainVM.ClearDoc();
-            }
-            else
-            {
-                System.Windows.MessageBox.Show("Wrong title, unable to execute ClearCommand.", "Exception");
-            }
+            System.Windows.MessageBox.Show("Wrong title, unable to execute ClearCommand.", "Exception");
         }
     }
 }

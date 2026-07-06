@@ -2,7 +2,7 @@ using System.Data;
 using System.Globalization;
 using Microsoft.Data.Sqlite;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Models.DbConnections
+namespace CommonUtils.Examples.HcsBudget.Models.DbConnections
 {
     public abstract class BaseDbConnection
     {

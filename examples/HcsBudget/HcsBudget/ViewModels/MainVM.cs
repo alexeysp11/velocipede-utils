@@ -3,12 +3,12 @@ using System.Data;
 using System.Linq;
 using System.Windows;
 using System.Windows.Input;
-using VelocipedeUtils.Examples.HcsBudget.Views;
-using VelocipedeUtils.Examples.HcsBudget.Commands;
-using VelocipedeUtils.Examples.HcsBudget.Models;
-using VelocipedeUtils.Examples.HcsBudget.Models.DbConnections;
+using CommonUtils.Examples.HcsBudget.Views;
+using CommonUtils.Examples.HcsBudget.Commands;
+using CommonUtils.Examples.HcsBudget.Models;
+using CommonUtils.Examples.HcsBudget.Models.DbConnections;
 
-namespace VelocipedeUtils.Examples.HcsBudget.ViewModels
+namespace CommonUtils.Examples.HcsBudget.ViewModels
 {
     public class MainVM
     {
@@ -438,7 +438,7 @@ namespace VelocipedeUtils.Examples.HcsBudget.ViewModels
             {
                 System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
                 {
-                    FileName = "https://github.com/alexeysp11/VelocipedeUtils.Examples.HcsBudget",
+                    FileName = "https://github.com/alexeysp11/CommonUtils.Examples.HcsBudget",
                     UseShellExecute = true
                 });
             }

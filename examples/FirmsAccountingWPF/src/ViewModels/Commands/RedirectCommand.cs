@@ -1,38 +1,37 @@
-using VelocipedeUtils.Examples.FirmsAccounting.ViewModels;
+using CommonUtils.Examples.FirmsAccounting.ViewModels;
 
-namespace VelocipedeUtils.Examples.FirmsAccounting.Commands
+namespace CommonUtils.Examples.FirmsAccounting.Commands;
+
+public class RedirectCommand : System.Windows.Input.ICommand
 {
-    public class RedirectCommand : System.Windows.Input.ICommand
+    private MainVM MainVM;
+
+    public RedirectCommand(MainVM mainVm)
     {
-        private MainVM MainVM;
+        this.MainVM = mainVm;
+    }
 
-        public RedirectCommand(MainVM mainVm)
+    public event System.EventHandler CanExecuteChanged;
+
+    public bool CanExecute(object parameter)
+    {
+        return true;
+    }
+
+    public void Execute(object parameter)
+    {
+        string parameterString = parameter as string;
+        if (parameterString == "Firms")
         {
-            this.MainVM = mainVm;
+            this.MainVM.RedirectToFirms();
         }
-
-        public event System.EventHandler CanExecuteChanged;
-
-        public bool CanExecute(object parameter)
+        else if (parameterString == "Docs")
         {
-            return true;
+            this.MainVM.RedirectToDocs();
         }
-
-        public void Execute(object parameter)
+        else
         {
-            string parameterString = parameter as string;
-            if (parameterString == "Firms")
-            {
-                this.MainVM.RedirectToFirms();
-            }
-            else if (parameterString == "Docs")
-            {
-                this.MainVM.RedirectToDocs();
-            }
-            else
-            {
-                System.Windows.MessageBox.Show($"Incorrect CommandParameter: {parameterString} inside RedirectCommand", "Exception");
-            }
+            System.Windows.MessageBox.Show($"Incorrect CommandParameter: {parameterString} inside RedirectCommand", "Exception");
         }
     }
 }

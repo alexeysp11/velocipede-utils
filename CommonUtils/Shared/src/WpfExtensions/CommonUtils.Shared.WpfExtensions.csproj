@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>CommonUtils.Shared.WpfExtensions</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <PackageId>CommonUtils.Shared.WpfExtensions</PackageId>
+    <Version>1.0.0-alpha</Version>
+    <Authors>alexeysp11</Authors>
+    <PackageDescription>A library of visual elements for WPF applications.</PackageDescription>
+    <RepositoryUrl>https://github.com/alexeysp11/common-utils</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

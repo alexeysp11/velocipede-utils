@@ -1,8 +1,8 @@
-<UserControl x:Class="VelocipedeUtils.Examples.HcsBudget.UserControls.DataIn"
+<UserControl x:Class="CommonUtils.Examples.HcsBudget.UserControls.DataIn"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:local="clr-namespace:VelocipedeUtils.Examples.HcsBudget"
-        xmlns:uc="clr-namespace:VelocipedeUtils.Examples.HcsBudget.UserControls">
+        xmlns:local="clr-namespace:CommonUtils.Examples.HcsBudget"
+        xmlns:uc="clr-namespace:CommonUtils.Examples.HcsBudget.UserControls">
     <Grid>
         <StackPanel Orientation="Vertical">
             <Label Name="lblReport" Content="DATA INPUT" />

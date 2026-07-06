@@ -1,6 +1,6 @@
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Commands
+namespace CommonUtils.Examples.HcsBudget.Commands
 {
     public class OutputCommand : System.Windows.Input.ICommand
     {

@@ -1,8 +1,8 @@
-<UserControl x:Class="VelocipedeUtils.Examples.HcsBudget.UserControls.Months"
+<UserControl x:Class="CommonUtils.Examples.HcsBudget.UserControls.Months"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:local="clr-namespace:VelocipedeUtils.Examples.HcsBudget"
-        xmlns:uc="clr-namespace:VelocipedeUtils.Examples.HcsBudget.UserControls">
+        xmlns:local="clr-namespace:CommonUtils.Examples.HcsBudget"
+        xmlns:uc="clr-namespace:CommonUtils.Examples.HcsBudget.UserControls">
     <Grid>
         <Line X1="150" X2="150" Y1="0" Y2="365" Margin="0,0,0,0" 
                 HorizontalAlignment="Left" VerticalAlignment="Top"

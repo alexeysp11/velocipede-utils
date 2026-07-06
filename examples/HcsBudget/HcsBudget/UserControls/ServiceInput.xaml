@@ -1,9 +1,9 @@
-<UserControl x:Class="VelocipedeUtils.Examples.HcsBudget.UserControls.ServiceInput"
+<UserControl x:Class="CommonUtils.Examples.HcsBudget.UserControls.ServiceInput"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:local="clr-namespace:VelocipedeUtils.Examples.HcsBudget"
-        xmlns:uc="clr-namespace:VelocipedeUtils.Examples.HcsBudget.UserControls"
-        xmlns:vm="clr-namespace:VelocipedeUtils.Examples.HcsBudget.ViewModels">
+        xmlns:local="clr-namespace:CommonUtils.Examples.HcsBudget"
+        xmlns:uc="clr-namespace:CommonUtils.Examples.HcsBudget.UserControls"
+        xmlns:vm="clr-namespace:CommonUtils.Examples.HcsBudget.ViewModels">
     <Grid>
         <StackPanel Orientation="Vertical">
             <StackPanel Orientation="Horizontal">

@@ -1,8 +1,9 @@
-# velocipede-utils 
+# common-utils
 
 [English](README.md) | [Русский](README.ru.md)
 
-Этот проект представляет собой централизованную библиотеку, предоставляющую широкий спектр функций: переиспользуемые модели данных, сервисы и расширения, которые предназначены для упрощения и ускорения разработки бизнес-приложений, в частности, в областях ERP и CRM.
+> **⚠️ Статус проекта: Архив / Историческая справка**  
+> Этот репозиторий является личной исследовательской песочницей и **больше не поддерживается и не развивается**. Код сохранен исключительно как технический справочник по реализации Fluent API для ADO.NET, извлечению метаданных БД и утилитам для CRM/ERP систем.
 
 ## Идея
 
@@ -18,17 +19,15 @@
 
 Список общих проектов (переиспользуемые модели данных, сервисы и расширения):
 
-- [CodeExtensions](VelocipedeUtils/Shared/src/CodeExtensions/README.ru.md)
-- [Communication](VelocipedeUtils/Shared/src/Communication/README.ru.md)
-- [DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.ru.md): унифицированные операции с реляционными базами данных, которые упрощают извлечение и вставку данных из разнородных источников.
-- [Models](VelocipedeUtils/Shared/src/Models/README.ru.md)
-- [Models.Business](VelocipedeUtils/Shared/src/Models.Business/README.ru.md): является реализацией общей объектной модели для бизнес-сущностей, используемых в рамках данного монорепозитория.
-- [Office](VelocipedeUtils/Shared/src/Office/README.ru.md): библиотека для работы с офисными форматами документов.
-- [Office.Extensions](VelocipedeUtils/Shared/src/Office.Extensions/README.ru.md): библиотека расширений для работы с офисными форматами документов.
-- [ServiceDiscoveryBpm](VelocipedeUtils/Shared/src/ServiceDiscoveryBpm/README.ru.md)
-- [WpfExtensions](VelocipedeUtils/Shared/src/WpfExtensions/README.ru.md): библиотека визуальных компонентов для WPF-приложений.
+- [CodeExtensions](CommonUtils/Shared/src/CodeExtensions/README.ru.md)
+- [DbOperations](CommonUtils/Shared/src/DbOperations/README.ru.md): унифицированные операции с реляционными базами данных, которые упрощают извлечение и вставку данных из разнородных источников.
+- [Models](CommonUtils/Shared/src/Models/README.ru.md)
+- [Models.Business](CommonUtils/Shared/src/Models.Business/README.ru.md): является реализацией общей объектной модели для бизнес-сущностей, используемых в рамках данного монорепозитория.
+- [Office](CommonUtils/Shared/src/Office/README.ru.md): библиотека для работы с офисными форматами документов.
+- [Office.Extensions](CommonUtils/Shared/src/Office.Extensions/README.ru.md): библиотека расширений для работы с офисными форматами документов.
+- [WpfExtensions](CommonUtils/Shared/src/WpfExtensions/README.ru.md): библиотека визуальных компонентов для WPF-приложений.
 
-### [VelocipedeUtils.Shared.DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.ru.md)
+### [CommonUtils.Shared.DbOperations](CommonUtils/Shared/src/DbOperations/README.ru.md)
 
 Библиотека предлагает функционал для унифицированных операций с реляционными базами данных, что упрощает извлечение и вставку данных из разнородных источников. Подобный функционал может быть необходим в таких приложениях как [sqlviewer](https://github.com/alexeysp11/sqlviewer).
 
@@ -73,28 +72,22 @@ dbConnection
 
 ## Проекты
 
-### [Ubp (aka UnifiedBusinessPlatform)](VelocipedeUtils/Ubp/README.ru.md)
+### [Ubp (aka UnifiedBusinessPlatform)](CommonUtils/Ubp/README.ru.md)
 
 Данный проект представляет собой веб-приложение на ASP.NET MVC, предназначенное для управления компанией (организационная структура, информация о сотрудниках, а также автоматизация ключевых HR-процессов).
 
-![Ubp.HomePage](VelocipedeUtils/Ubp/docs/img/Ubp.HomePage.png)
+![Ubp.HomePage](CommonUtils/Ubp/docs/img/Ubp.HomePage.png)
 
 Визуализация иерархической структуры компании: организации, департаменты, команды, должности:
 
-![Ubp.Organizations](VelocipedeUtils/Ubp/docs/img/Ubp.Organizations.png)
+![Ubp.Organizations](CommonUtils/Ubp/docs/img/Ubp.Organizations.png)
 
 Управление информацией о сотрудниках:
 
-![Ubp.Employees](VelocipedeUtils/Ubp/docs/img/Ubp.Employees.png)
+![Ubp.Employees](CommonUtils/Ubp/docs/img/Ubp.Employees.png)
 
 Планируемые доработки:
 - **Управление отсутствиями**: Система учета отпусков, больничных и других видов отсутствий сотрудников.
 - **Расчет зарплаты**: Автоматический расчет заработной платы на основании отработанного времени и других факторов.
 - **Внутренняя документация**: Инструмент для хранения и управления внутренними документами компании, такими как политики, процедуры, инструкции.
 - **База знаний**: Создание и поддержка базы знаний для обмена опытом и информацией между сотрудниками.
-
-### [DataStorage](VelocipedeUtils/DataStorage/README.ru.md)
-
-Данный проект предназначен для изучения и реализации различных типов хранилищ данных, а также для исследования принципов построения распределенных систем.
-
-Цель проекта: углубленное понимание архитектуры, особенностей и методов оптимизации различных хранилищ данных, от реляционных баз данных до key-value и key-attribute-value хранилищ, как в in-memory, так и в persistent реализации.

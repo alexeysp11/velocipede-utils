@@ -1,7 +1,7 @@
-﻿<Application x:Class="VelocipedeUtils.Examples.FirmsAccounting.App"
+﻿<Application x:Class="CommonUtils.Examples.FirmsAccounting.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:VelocipedeUtils.Examples.FirmsAccounting"
+             xmlns:local="clr-namespace:CommonUtils.Examples.FirmsAccounting"
              StartupUri="Views/MainWindow.xaml">
     <Application.Resources>
          

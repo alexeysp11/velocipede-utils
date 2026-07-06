@@ -1,7 +1,7 @@
 using System.Windows;
 using System.Windows.Controls;
 
-namespace VelocipedeUtils.Examples.HcsBudget.UserControls
+namespace CommonUtils.Examples.HcsBudget.UserControls
 {
     /// <summary>
     /// Interaction logic for ServiceInput.xaml

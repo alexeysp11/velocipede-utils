@@ -1,8 +1,8 @@
 using System.Windows;
 using System.Windows.Controls;
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.UserControls
+namespace CommonUtils.Examples.HcsBudget.UserControls
 {
     /// <summary>
     /// Interaction logic for Months.xaml
@@ -28,7 +28,7 @@ namespace VelocipedeUtils.Examples.HcsBudget.UserControls
                     if (month.Label == selectedMonth)
                     {
                         this.MainVM.SelectHcs(month.PeriodId);
-                        this.MainVM.SelectedHcs = new VelocipedeUtils.Examples.HcsBudget.Models.Hcs(month.PeriodId);
+                        this.MainVM.SelectedHcs = new CommonUtils.Examples.HcsBudget.Models.Hcs(month.PeriodId);
                         break;
                     }
                 }

@@ -1,7 +1,7 @@
 ﻿using System.Windows;
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Views
+namespace CommonUtils.Examples.HcsBudget.Views
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml
