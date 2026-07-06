@@ -12,30 +12,29 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using VelocipedeUtils.Examples.FirmsAccounting.ViewModels;
+using CommonUtils.Examples.FirmsAccounting.ViewModels;
 
-namespace VelocipedeUtils.Examples.FirmsAccounting.Views
+namespace CommonUtils.Examples.FirmsAccounting.Views;
+
+/// <summary>
+/// Interaction logic for MainWindow.xaml
+/// </summary>
+public partial class MainWindow : Window
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
-    public partial class MainWindow : Window
-    {
-        public string FirmWindowTitle 
-        { 
-            get { return "Firms-Accounting: firms";  } 
-        }
-        
-        public string DocWindowTitle 
-        { 
-            get { return "Firms-Accounting: documents"; } 
-        }
+    public string FirmWindowTitle 
+    { 
+        get { return "Firms-Accounting: firms";  } 
+    }
+    
+    public string DocWindowTitle 
+    { 
+        get { return "Firms-Accounting: documents"; } 
+    }
 
-        public MainWindow()
-        {
-            InitializeComponent();
-            this.Title = FirmWindowTitle;
-            DataContext = new MainVM(this);
-        }
+    public MainWindow()
+    {
+        InitializeComponent();
+        this.Title = FirmWindowTitle;
+        DataContext = new MainVM(this);
     }
 }

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Data;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Models.DbConnections
+namespace CommonUtils.Examples.HcsBudget.Models.DbConnections
 {
     public interface IHcsDbConnection 
     {

@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Globalization;
-using VelocipedeUtils.Examples.HcsBudget.Models;
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.Models;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.Models.DbConnections
+namespace CommonUtils.Examples.HcsBudget.Models.DbConnections
 {
     public class DbConnection : BaseDbConnection, IHcsDbConnection, IStateDbConnection
     {

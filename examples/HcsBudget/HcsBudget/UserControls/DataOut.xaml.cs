@@ -1,10 +1,10 @@
 using System.Data;
 using System.Windows;
 using System.Windows.Controls;
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
-using VelocipedeUtils.Examples.HcsBudget.Models;
+using CommonUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.Models;
 
-namespace VelocipedeUtils.Examples.HcsBudget.UserControls
+namespace CommonUtils.Examples.HcsBudget.UserControls
 {
     /// <summary>
     /// Interaction logic for DataOut.xaml

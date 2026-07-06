@@ -1,8 +1,9 @@
-# velocipede-utils 
+# common-utils
 
 [English](README.md) | [Русский](README.ru.md)
 
-This project is a centralized library that provides a wide range of functions: reusable data models, services, and extensions that are designed to simplify and speed up the development of business applications, particularly in the areas of ERP and CRM.
+> **⚠️ Project Status: Archived & Legacy Reference**  
+> This repository is a personal R&D playground and is **no longer actively maintained or developed**. The code is preserved strictly as a historical technical reference for fluent ADO.NET wrappers, metadata extraction, and enterprise CRM/ERP utility extensions.
 
 ## Idea
 
@@ -18,17 +19,15 @@ As a result, it was decided to create a mono-repository, which included most of 
 
 List of the shared projects (reusable data models, services, and extensions):
 
-- [CodeExtensions](VelocipedeUtils/Shared/src/CodeExtensions/README.md)
-- [Communication](VelocipedeUtils/Shared/src/Communication/README.md)
-- [DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.md): unified operations with relational databases, simplifying the extraction and insertion of data from disparate sources.
-- [Models](VelocipedeUtils/Shared/src/Models/README.md)
-- [Models.Business](VelocipedeUtils/Shared/src/Models.Business/README.md): is an implementation of a shared object model for business entities used within the mono-repository.
-- [Office](VelocipedeUtils/Shared/src/Office/README.md): library for working with office document formats.
-- [Office.Extensions](VelocipedeUtils/Shared/src/Office.Extensions/README.md): extension library for working with office document formats.
-- [ServiceDiscoveryBpm](VelocipedeUtils/Shared/src/ServiceDiscoveryBpm/README.md)
-- [WpfExtensions](VelocipedeUtils/Shared/src/WpfExtensions/README.md): is a library of visual elements for WPF applications.
+- [CodeExtensions](CommonUtils/Shared/src/CodeExtensions/README.md)
+- [DbOperations](CommonUtils/Shared/src/DbOperations/README.md): unified operations with relational databases, simplifying the extraction and insertion of data from disparate sources.
+- [Models](CommonUtils/Shared/src/Models/README.md)
+- [Models.Business](CommonUtils/Shared/src/Models.Business/README.md): is an implementation of a shared object model for business entities used within the mono-repository.
+- [Office](CommonUtils/Shared/src/Office/README.md): library for working with office document formats.
+- [Office.Extensions](CommonUtils/Shared/src/Office.Extensions/README.md): extension library for working with office document formats.
+- [WpfExtensions](CommonUtils/Shared/src/WpfExtensions/README.md): is a library of visual elements for WPF applications.
 
-### [VelocipedeUtils.Shared.DbOperations](VelocipedeUtils/Shared/src/DbOperations/README.md)
+### [CommonUtils.Shared.DbOperations](CommonUtils/Shared/src/DbOperations/README.md)
 
 The library offers functionality for unified operations with relational databases, simplifying the extraction and insertion of data from disparate sources. This functionality may be necessary in applications such as [sqlviewer](https://github.com/alexeysp11/sqlviewer).
 
@@ -73,28 +72,22 @@ This library provides functionality for communicating with relational databases 
 
 ## Projects
 
-### [Ubp (aka UnifiedBusinessPlatform)](VelocipedeUtils/Ubp/README.md)
+### [Ubp (aka UnifiedBusinessPlatform)](CommonUtils/Ubp/README.md)
 
 This project is a web application on ASP.NET MVC, designed for company management (organizational structure, employee information, and automation of key HR processes).
 
-![Ubp.HomePage](VelocipedeUtils/Ubp/docs/img/Ubp.HomePage.png)
+![Ubp.HomePage](CommonUtils/Ubp/docs/img/Ubp.HomePage.png)
 
 Visualization of the hierarchical structure of the company: organizations, departments, teams, positions:
 
-![Ubp.Organizations](VelocipedeUtils/Ubp/docs/img/Ubp.Organizations.png)
+![Ubp.Organizations](CommonUtils/Ubp/docs/img/Ubp.Organizations.png)
 
 Employee information management:
 
-![Ubp.Employees](VelocipedeUtils/Ubp/docs/img/Ubp.Employees.png)
+![Ubp.Employees](CommonUtils/Ubp/docs/img/Ubp.Employees.png)
 
 Planned improvements:
 - **Absence management**: A system for recording vacations, sick leaves, and other types of employee absences.
 - **Payroll calculation**: Automatic calculation of wages based on hours worked and other factors.
 - **Internal Documentation**: A tool for storing and managing internal company documents such as policies, procedures, instructions.
 - **Knowledge Base**: Creating and maintaining a knowledge base for sharing experiences and information between employees.
-
-### [DataStorage](VelocipedeUtils/DataStorage/README.md)
-
-This project is designed to study and implement various types of data storage, as well as to study the principles of building distributed systems.
-
-Project goal: in-depth understanding of the architecture, features and optimization methods of various data storages, from relational databases to key-value and key-attribute-value storages, both in-memory and persistent implementations.

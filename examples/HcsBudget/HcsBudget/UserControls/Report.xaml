@@ -1,9 +1,9 @@
-<UserControl x:Class="VelocipedeUtils.Examples.HcsBudget.UserControls.Report"
+<UserControl x:Class="CommonUtils.Examples.HcsBudget.UserControls.Report"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:local="clr-namespace:VelocipedeUtils.Examples.HcsBudget"
-        xmlns:uc="clr-namespace:VelocipedeUtils.Examples.HcsBudget.UserControls"
-        xmlns:vm="clr-namespace:VelocipedeUtils.Examples.HcsBudget.ViewModels">
+        xmlns:local="clr-namespace:CommonUtils.Examples.HcsBudget"
+        xmlns:uc="clr-namespace:CommonUtils.Examples.HcsBudget.UserControls"
+        xmlns:vm="clr-namespace:CommonUtils.Examples.HcsBudget.ViewModels">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="145" />

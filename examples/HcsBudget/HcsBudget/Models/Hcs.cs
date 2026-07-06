@@ -1,4 +1,4 @@
-namespace VelocipedeUtils.Examples.HcsBudget.Models
+namespace CommonUtils.Examples.HcsBudget.Models
 {
     public class Hcs 
     {

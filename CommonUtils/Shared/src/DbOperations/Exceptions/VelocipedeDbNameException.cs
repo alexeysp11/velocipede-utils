@@ -1,0 +1,40 @@
+﻿using CommonUtils.Shared.DbOperations.Constants;
+
+namespace CommonUtils.Shared.DbOperations.Exceptions;
+
+/// <summary>
+/// The exception that is thrown when an invalid database name is specified in the connection string.
+/// </summary>
+[Serializable]
+public class VelocipedeDbNameException : VelocipedeDbConnectParamsException
+{
+    /// <summary>
+    /// Constructor that sets the <see cref="Exception.Message"/> field to default value.
+    /// </summary>
+    /// <remarks>Default value of the exception is specified as <see cref="ErrorMessageConstants.IncorrectDatabaseName"/>.</remarks>
+    public VelocipedeDbNameException()
+        : base(ErrorMessageConstants.IncorrectDatabaseName)
+    {
+    }
+
+    /// <summary>
+    /// Constructor that includes info about inner exception, and sets the <see cref="Exception.Message"/> field to default value.
+    /// </summary>
+    /// <remarks>Default value of the exception is specified as <see cref="ErrorMessageConstants.IncorrectDatabaseName"/>.</remarks>
+    public VelocipedeDbNameException(Exception innerException)
+        : base(ErrorMessageConstants.IncorrectDatabaseName, innerException)
+    {
+    }
+
+    /// <inheritdoc/>
+    public VelocipedeDbNameException(string message)
+        : base(ExceptionHelper.WrapMessageIfNull(message, typeof(VelocipedeDbNameException)))
+    {
+    }
+
+    /// <inheritdoc/>
+    public VelocipedeDbNameException(string message, Exception innerException)
+        : base(ExceptionHelper.WrapMessageIfNull(message, typeof(VelocipedeDbNameException)), innerException)
+    {
+    }
+}

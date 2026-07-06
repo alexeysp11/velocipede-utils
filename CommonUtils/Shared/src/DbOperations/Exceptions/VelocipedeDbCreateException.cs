@@ -1,0 +1,40 @@
+﻿using CommonUtils.Shared.DbOperations.Constants;
+
+namespace CommonUtils.Shared.DbOperations.Exceptions;
+
+/// <summary>
+/// The exception that is thrown when the database creation failed.
+/// </summary>
+[Serializable]
+public class VelocipedeDbCreateException : Exception
+{
+    /// <summary>
+    /// Constructor that sets the <see cref="Exception.Message"/> field to default value.
+    /// </summary>
+    /// <remarks>Default value of the exception is specified as <see cref="ErrorMessageConstants.UnableToCreateDatabase"/>.</remarks>
+    public VelocipedeDbCreateException()
+        : base(ErrorMessageConstants.UnableToCreateDatabase)
+    {
+    }
+
+    /// <summary>
+    /// Constructor that includes info about inner exception, and sets the <see cref="Exception.Message"/> field to default value.
+    /// </summary>
+    /// <remarks>Default value of the exception is specified as <see cref="ErrorMessageConstants.UnableToCreateDatabase"/>.</remarks>
+    public VelocipedeDbCreateException(Exception innerException)
+        : base(ErrorMessageConstants.UnableToCreateDatabase, innerException)
+    {
+    }
+
+    /// <inheritdoc/>
+    public VelocipedeDbCreateException(string message)
+        : base(ExceptionHelper.WrapMessageIfNull(message, typeof(VelocipedeDbCreateException)))
+    {
+    }
+
+    /// <inheritdoc/>
+    public VelocipedeDbCreateException(string message, Exception innerException)
+        : base(ExceptionHelper.WrapMessageIfNull(message, typeof(VelocipedeDbCreateException)), innerException)
+    {
+    }
+}

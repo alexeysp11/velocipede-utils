@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Windows;
 using System.Windows.Controls;
-using VelocipedeUtils.Examples.HcsBudget.ViewModels;
+using CommonUtils.Examples.HcsBudget.ViewModels;
 
-namespace VelocipedeUtils.Examples.HcsBudget.UserControls
+namespace CommonUtils.Examples.HcsBudget.UserControls
 {
     /// <summary>
     /// Interaction logic for Report.xaml
